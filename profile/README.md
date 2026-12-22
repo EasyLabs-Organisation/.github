@@ -1,10 +1,10 @@
 <p>
 <picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/banner-narrow-dark.svg">
-  <source media="(max-width: 640px)" srcset="assets/banner-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="EasyLabs: an open laboratory for building, training and studying small AI models on your own computer">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/banner-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/banner-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/banner-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/banner-light.svg" width="100%" alt="EasyLabs: an open laboratory for building, training and studying small AI models on your own computer">
 </picture>
 </p>
 
@@ -12,11 +12,11 @@ Put a model together from blocks, train it on your own computer and find out wha
 
 <p>
 <picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/steps-dark.svg">
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/steps-narrow-dark.svg">
-  <source media="(max-width: 640px)" srcset="assets/steps-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/steps-dark.svg">
-  <img src="assets/steps-light.svg" width="100%" alt="Four steps on one line. Build: connect blocks into a model; what does not fit is named before you train. Train: on your own computer, within the limits you set. Compare: with several seeds, because one run proves little. Try it: give the model an input and see how likely it found each token.">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/steps-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/steps-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/steps-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/steps-dark.svg">
+  <img src="https://raw.githubusercontent.com/EasyLabs-Organisation/.github/main/profile/assets/steps-light.svg" width="100%" alt="Four steps on one line. Build: connect blocks into a model; what does not fit is named before you train. Train: on your own computer, within the limits you set. Compare: with several seeds, because one run proves little. Try it: give the model an input and see how likely it found each token.">
 </picture>
 </p>
 
