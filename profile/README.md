@@ -23,6 +23,6 @@ Put a model together from blocks, train it on your own computer and find out wha
 - **On your computer.** A network connection opens only after a click, or at the start if you switched the check for updates on. No graphics card is needed.
 - **Learn as you go.** Lessons lead from the first training to a block of your own, and a glossary explains the words. The window speaks English and German.
 
-**The first release is in preparation.** EasyLabs runs on Windows 10 and 11 and is under the MIT license.
+**The first version is out.** [Download it](https://github.com/EasyLabs-Organisation/EasyLabs/releases) for Windows, Linux or macOS, or [read the source](https://github.com/EasyLabs-Organisation/EasyLabs). It is an early version, under the MIT license.
 
 <sub>From the maker of [Skipper](https://github.com/skipper-organisation) and [SAMI](https://sami-agent.com).</sub>
